@@ -1,6 +1,6 @@
 {
   "updated_at": "2027-01-01 16:08 기준 · 마감순",
-  "count": 58,
+  "count": 47,
   "jobs": [
     {
       "id": "kiwoom-cap-24046",
@@ -465,25 +465,6 @@
       "url": "https://linkareer.com/activity/372968"
     },
     {
-      "id": "celltrionph-138766",
-      "org": "셀트리온제약",
-      "title": "관리 부문별 신입채용 (인사 청주 / 회계 과천 · 정규직)",
-      "source": "채용홈",
-      "categories": [
-        "사무·행정",
-        "금융·재무"
-      ],
-      "due": "2027-01-10",
-      "due_label": "~01/10(일) 23:59",
-      "added": "2026-12-31",
-      "favorited": false,
-      "details": [
-        "학사↑·2027.2 졸업예정 · TOEIC 700↑",
-        "사무·행정 · 금융·재무"
-      ],
-      "url": "https://celltrionph.recruiter.co.kr/career/jobs/138766"
-    },
-    {
       "id": "kofia-43741",
       "org": "피데스자산운용",
       "title": "투자운용본부 마케팅 (채용연계형 인턴 · 서울 여의도)",
@@ -559,24 +540,6 @@
         "금융 · 재무"
       ],
       "url": "https://tgm.ninehire.site/job_posting/0cnDQEyc"
-    },
-    {
-      "id": "yg-138696",
-      "org": "YG엔터테인먼트",
-      "title": "자금팀 자금·미회수채권 관리 신입 (계약직 · 마포)",
-      "source": "채용홈",
-      "categories": [
-        "금융·재무"
-      ],
-      "due": "2027-01-11",
-      "due_label": "~01/11(월) 15:00",
-      "added": "2026-12-31",
-      "favorited": false,
-      "details": [
-        "대졸 4년↑ · 재무/회계/결산",
-        "금융·재무"
-      ],
-      "url": "https://yg-entertainment.recruiter.co.kr/career/jobs/138696"
     },
     {
       "id": "kakaobank-youth-589431",
@@ -693,45 +656,6 @@
       "url": "https://eugene.recruiter.co.kr"
     },
     {
-      "id": "ext-kcue-2027",
-      "org": "한국대학교육협의회",
-      "title": "2027년 정규직 채용 (연구 4급 · 재무회계/국제협력 5급)",
-      "source": "공공·기타",
-      "categories": [
-        "재무·회계",
-        "연구",
-        "사무·행정"
-      ],
-      "due": "2027-01-12",
-      "due_label": "~01/12(화) 11:00",
-      "added": "2026-12-30",
-      "favorited": false,
-      "details": [
-        "정규직·서울 금천/여의도",
-        "재무·회계 · 연구 · 사무·행정"
-      ],
-      "url": "https://kcue.recruiter.co.kr"
-    },
-    {
-      "id": "alio-308420",
-      "org": "KDI국제정책대학원",
-      "title": "2026년 제7차 직원 채용 · 교육행정 (세종·1명)",
-      "source": "공공기관",
-      "categories": [
-        "행정",
-        "사무"
-      ],
-      "due": "2027-01-12",
-      "due_label": "~01/12(화)",
-      "added": "2026-12-29",
-      "favorited": false,
-      "details": [
-        "무기계약직 · 신입+경력",
-        "행정 · 사무"
-      ],
-      "url": "https://kdischool.recruiter.co.kr/career/jobs/138569"
-    },
-    {
       "id": "kofia-43713",
       "org": "유안타증권",
       "title": "신탁솔루션팀 신입/경력 전문직 (SPC·재산신탁)",
@@ -749,25 +673,6 @@
         "금융 · 사무"
       ],
       "url": "https://yuantakorea.recruiter.co.kr"
-    },
-    {
-      "id": "alio-308428",
-      "org": "한국고용노동교육원",
-      "title": "2027년 1차 계약직(교육행정 8명)·청년인턴(3명) (경기 광주)",
-      "source": "공공기관",
-      "categories": [
-        "행정",
-        "사무"
-      ],
-      "due": "2027-01-12",
-      "due_label": "~01/12(화)",
-      "added": "2026-12-29",
-      "favorited": false,
-      "details": [
-        "계약/인턴 · 학력무관",
-        "행정 · 사무"
-      ],
-      "url": "https://keli-recruit.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=276405"
     },
     {
       "id": "work24-190600",
@@ -884,64 +789,6 @@
       "url": "https://biz.korea.ac.kr/cdc/recruitment/recruitment_view.html?key=&keyfield=&no=15044&page=1"
     },
     {
-      "id": "alio-308527",
-      "org": "한국국방연구원",
-      "title": "2027년 정기 1차 채용 (연구직·관리직·위촉직 23명)",
-      "source": "잡알리오",
-      "categories": [
-        "연구·리서치",
-        "행정·사무",
-        "공공"
-      ],
-      "due": "2027-01-15",
-      "due_label": "~01/15(금)",
-      "added": "2027-01-01",
-      "favorited": false,
-      "details": [
-        "서울·충남·석사포함·신입+경력",
-        "연구/행정"
-      ],
-      "url": "https://job.alio.go.kr/recruitview.do?idx=308527"
-    },
-    {
-      "id": "kipot-55921425",
-      "org": "과학치안진흥센터",
-      "title": "2026년 제5차 직원 공채 · 행정직 (정규직 · 경력무관, 회계·총무·인사)",
-      "source": "고용24",
-      "categories": [
-        "사무·행정",
-        "재무·회계"
-      ],
-      "due": "2027-01-15",
-      "due_label": "~01/15(금)",
-      "added": "2026-12-28",
-      "favorited": false,
-      "details": [
-        "서울 종로(안국역) · 대졸 이상",
-        "사무·행정 · 재무·회계"
-      ],
-      "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=CSI&infoTypeGroup=tb_workinfogubun&wantedAuthNo=55921425"
-    },
-    {
-      "id": "hansol-374901",
-      "org": "한솔제지",
-      "title": "채용연계형 인턴 (자금 · 자금수지/외환/결산)",
-      "source": "링커리어",
-      "categories": [
-        "금융·투자",
-        "재무·회계"
-      ],
-      "due": "2027-01-17",
-      "due_label": "~01/17(일) 24:00",
-      "added": "2027-01-01",
-      "favorited": false,
-      "details": [
-        "서울 중구·2~7월 후 전환심사",
-        "재무/자금"
-      ],
-      "url": "https://linkareer.com/activity/374901"
-    },
-    {
       "id": "kofia-43737",
       "org": "흥국자산운용",
       "title": "멀티에셋운용본부 퀀트·인덱스운용 주니어 (서울 종로)",
@@ -1019,25 +866,6 @@
       "url": "https://linkareer.com/activity/374282"
     },
     {
-      "id": "kakaopay-250181",
-      "org": "카카오페이",
-      "title": "[어시스턴트] 보험 상담 내비게이션 기획/운영 지원 (판교)",
-      "source": "채용홈",
-      "categories": [
-        "연구·리서치",
-        "금융·재무"
-      ],
-      "due": "2099-12-31",
-      "due_label": "상시(채용 시 마감)",
-      "added": "2026-12-31",
-      "favorited": false,
-      "details": [
-        "3개월 · 월 247.8만(식대 포함) · 데이터분석",
-        "연구·리서치 · 금융·재무"
-      ],
-      "url": "https://careers.kakaopay.com/ko/o/250181"
-    },
-    {
       "id": "itw-437446",
       "org": "트래블월렛",
       "title": "AML 운영 담당자 인턴 (고객확인·거래모니터링·6개월)",
@@ -1054,44 +882,6 @@
         "금융"
       ],
       "url": "https://inthiswork.com/archives/437446"
-    },
-    {
-      "id": "ups-marken-r26045969",
-      "org": "UPS (Marken Korea)",
-      "title": "청구·미수금 관리 스페셜리스트 (1년 계약직 · 송장 불일치·DSO 관리)",
-      "source": "외국계",
-      "categories": [
-        "재무·회계",
-        "사무·행정"
-      ],
-      "due": "2099-12-31",
-      "due_label": "상시(채용 시 마감)",
-      "added": "2026-12-28",
-      "favorited": false,
-      "details": [
-        "서울 영등포/부산 강서 · 영어 능통·학사",
-        "재무·회계 · 사무·행정"
-      ],
-      "url": "https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26045969EXTERNALENGLOBAL/-MARKEN-KOREA-Billing-Collections-Specialist-Fixed-Term"
-    },
-    {
-      "id": "kofia-43681",
-      "org": "토스증권",
-      "title": "해외 주식 운영 담당자 (데스크)",
-      "source": "금투협",
-      "categories": [
-        "금융",
-        "사무·행정"
-      ],
-      "due": "2099-12-31",
-      "due_label": "상시(채용 시 마감)",
-      "added": "2026-12-24",
-      "favorited": false,
-      "details": [
-        "계약직 1년·3교대",
-        "금융 · 사무·행정"
-      ],
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43681"
     },
     {
       "id": "itw-436549",
