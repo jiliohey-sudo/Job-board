@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01 16:02 기준 · 마감순",
-  "count": 54,
+  "updated_at": "2027-01-01 16:08 기준 · 마감순",
+  "count": 58,
   "jobs": [
     {
       "id": "kiwoom-cap-24046",
@@ -139,6 +139,25 @@
       "url": "https://inthiswork.com/archives/436684"
     },
     {
+      "id": "alio-308251",
+      "org": "국립중앙의료원",
+      "title": "사무행정직 6급 행정 (정규직 5명 · 경영기획/인사/계약)",
+      "source": "잡알리오",
+      "categories": [
+        "행정·사무",
+        "공공"
+      ],
+      "due": "2027-01-05",
+      "due_label": "~01/05(화)",
+      "added": "2027-01-01",
+      "favorited": false,
+      "details": [
+        "서울 중구·신입+경력·학력무관",
+        "공기업 사무"
+      ],
+      "url": "https://job.alio.go.kr/recruitview.do?idx=308251"
+    },
+    {
       "id": "ext-koreainv-int",
       "org": "한국투자증권",
       "title": "리서치본부 운영지원 인턴 (6개월·여의도)",
@@ -175,6 +194,26 @@
         "재무 · 사무·행정"
       ],
       "url": "https://inthiswork.com/archives/436494"
+    },
+    {
+      "id": "alio-308291",
+      "org": "한국남동발전",
+      "title": "2027년 신입사원 채용 (사무 대졸수준 10명 포함 109명)",
+      "source": "잡알리오",
+      "categories": [
+        "행정·사무",
+        "재무·회계",
+        "공공"
+      ],
+      "due": "2027-01-06",
+      "due_label": "~01/06(수) 10:00",
+      "added": "2027-01-01",
+      "favorited": false,
+      "details": [
+        "정규직·토익 700↑·전국/진주",
+        "공기업 사무"
+      ],
+      "url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=308291"
     },
     {
       "id": "ext-shbank-26h2",
@@ -785,6 +824,44 @@
         "사무·행정 · 금융"
       ],
       "url": "https://www.egic.co.kr/web/wcp/WCPRE01M05.html?blobNo=471898"
+    },
+    {
+      "id": "alio-308503",
+      "org": "한국농수산식품유통공사",
+      "title": "기간제(휴직대체) 일반행정지원 채용 (22명)",
+      "source": "잡알리오",
+      "categories": [
+        "행정·사무",
+        "공공"
+      ],
+      "due": "2027-01-14",
+      "due_label": "~01/14(목)",
+      "added": "2027-01-01",
+      "favorited": false,
+      "details": [
+        "신입·학력무관·서울경기/부산 등",
+        "공기업 행정"
+      ],
+      "url": "https://job.alio.go.kr/recruitview.do?idx=308503"
+    },
+    {
+      "id": "alio-308558",
+      "org": "한국수자원공사",
+      "title": "2027년 상반기 일반직 신입사원 공채 (행정 포함 305명)",
+      "source": "잡알리오",
+      "categories": [
+        "행정·사무",
+        "공공"
+      ],
+      "due": "2027-01-14",
+      "due_label": "01/07~01/14(목) 14:00",
+      "added": "2027-01-01",
+      "favorited": false,
+      "details": [
+        "정규직·전국/부산·세종·학력무관",
+        "공기업 사무"
+      ],
+      "url": "https://job.alio.go.kr/recruitview.do?idx=308558"
     },
     {
       "id": "kpmg-rc-15044",
